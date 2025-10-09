@@ -1,1 +1,5 @@
-{\rtf1}
+FROM python:3.6
+COPY . /app
+WORKDIR /app
+ENTRYPOINT ["python"]
+CMD ["app.py"]
